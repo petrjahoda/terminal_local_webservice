@@ -1,6 +1,6 @@
 module terminal_local_webservice
 
-go 1.25
+go 1.27
 
 require (
 	github.com/julienschmidt/httprouter v1.3.0
